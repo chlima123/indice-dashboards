@@ -39,6 +39,8 @@ ITENS = [
     ("economia-offline", "saude", "Tempo de tela e “economia offline”: a indústria que vende atrito (Men's Health UK)"),
     ("dicionario-hermeneutica", "livro", "Dicionário de Hermenêutica (Streck): 15 capítulos, 29 conceitos"),
     ("votos-mppe-2026", "politica", "Votos por candidato · MPPE (com senha)"),
+    # ---------------- Aplicativos
+    ("cubo-magico-guia", "apps", "Cubo mágico 3×3: pinte o seu cubo e receba as instruções passo a passo, movimento por movimento"),
     # ---------------- MPPE
     ("correicoes-mppe", "mppe", "Registro de correições da CGMP/MPPE"),
     ("dashboard-processos-sim-2026", "mppe", "Painel de processos do Conselho Superior (SIM)"),

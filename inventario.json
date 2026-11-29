@@ -1,4 +1,40 @@
 {
+ "cubo-magico-guia": {
+  "host": "cubo-magico-guia.vercel.app",
+  "code": "200",
+  "title": "Cubo Mágico 3×3 · montagem guiada",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "guia-organon": {
+  "host": "guia-organon.vercel.app",
+  "code": "200",
+  "title": "Órganon — guia de leitura",
+  "gate": false
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "guia-etica-nicomaco": {
+  "host": "guia-etica-nicomaco.vercel.app",
+  "code": "200",
+  "title": "Ética a Nicômaco — guia de leitura",
+  "gate": false
+ },
+ "march-of-folly": {
+  "host": "march-of-folly.vercel.app",
+  "code": "200",
+  "title": "The March of Folly — guia de leitura",
+  "gate": false
+ },
  "lyra-promotoria-publica": {
   "host": "lyra-promotoria-publica.vercel.app",
   "code": "200",
@@ -27,18 +63,6 @@
   "host": "ferias-familia-2026-2027.vercel.app",
   "code": "200",
   "title": "Férias em Família",
-  "gate": false
- },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
  "cond-membros-mppe": {
@@ -839,18 +863,6 @@
   "title": "Grafo do Vault · chlima123",
   "gate": true
  },
- "guia-organon": {
-  "host": "guia-organon.vercel.app",
-  "code": "200",
-  "title": "Órganon — Guia Interativo",
-  "gate": false
- },
- "guia-etica-nicomaco": {
-  "host": "guia-etica-nicomaco.vercel.app",
-  "code": "200",
-  "title": "Ética a Nicômaco — Guia Interativo",
-  "gate": false
- },
  "obsidian-guia-interativo": {
   "host": "obsidian-guia-interativo.vercel.app",
   "code": "200",
@@ -982,11 +994,5 @@
   "code": "200",
   "title": "Registro de Correições — CGMP/MPPE",
   "gate": true
- },
- "march-of-folly": {
-  "host": "march-of-folly.vercel.app",
-  "code": "200",
-  "title": "The March of Folly — guia de leitura",
-  "gate": false
  }
 }
