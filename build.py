@@ -123,7 +123,7 @@ ITENS = [
     ("dez-drogas", "livro", "Dez drogas, de Thomas Hager: dez capítulos, resumo em nove seções, síntese transversal e glossário"),
     ("roteiro-construir-sertao", "livro", "Roteiro para construir no Sertão do Araripe"),
     ("guia-aristoteles", "livro", "Hub dos guias de Aristóteles"),
-    ("guia-etica-nicomaco", "livro", "Ética a Nicômaco, guia interativo"),
+    ("guia-etica-nicomaco", "livro", "Ética a Nicômaco, de Aristóteles — guia de leitura: 10 livros, 55 subseções, 37 citações conferidas, 38 conceitos, 8 eixos (refeito 29/11/2026)"),
     ("guia-politica", "livro", "Política, de Aristóteles"),
     ("guia-poetica", "livro", "Poética, de Aristóteles — guia de leitura: 26 capítulos, 104 subseções, 33 citações conferidas, 38 conceitos, 7 eixos (refeito 21/11/2026)"),
     ("guia-metafisica", "livro", "Metafísica, de Aristóteles: 14 livros, 70 subseções, 18 citações conferidas, 8 eixos e 27 conceitos"),
@@ -207,6 +207,7 @@ ITENS = [
     ("guia-teste", "tech", "Obra de teste — modelo de guia interativo"),
     # ---------------- Pessoal
     ("clima-pe", "pessoal", "Acompanhamento meteorológico de Pernambuco"),
+    ("ferias-familia-2026-2027", "pessoal", "Férias em Família 2026/2027 — PWA do Natal em Maragogi e do Réveillon em Chã Grande: 7 abas, 26 tarefas, 14 grupos de compra, 9 rotinas"),
     ("vault-chlima123", "pessoal", "Painel do vault chlima123"),
     ("vault-grapho-chlima123", "pessoal", "Grafo de notas do vault chlima123"),
     ("okinawa-vanekairi", "pessoal", "Caderno de viagem Okinawa — OMO5 Naha"),

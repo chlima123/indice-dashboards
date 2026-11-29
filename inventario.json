@@ -982,5 +982,11 @@
   "code": "200",
   "title": "Registro de Correições — CGMP/MPPE",
   "gate": true
+ },
+ "march-of-folly": {
+  "host": "march-of-folly.vercel.app",
+  "code": "200",
+  "title": "The March of Folly — guia de leitura",
+  "gate": false
  }
 }
