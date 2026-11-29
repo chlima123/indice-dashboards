@@ -1,4 +1,46 @@
 {
+ "lyra-promotoria-publica": {
+  "host": "lyra-promotoria-publica.vercel.app",
+  "code": "200",
+  "title": "Teoria e Prática da Promotoria Pública — guia de leitura",
+  "gate": false
+ },
+ "sobre-a-china": {
+  "host": "sobre-a-china.vercel.app",
+  "code": "200",
+  "title": "Sobre a China — guia de leitura",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "guia-sobre-a-alma": {
+  "host": "guia-sobre-a-alma.vercel.app",
+  "code": "200",
+  "title": "Sobre a Alma — guia de leitura",
+  "gate": false
+ },
+ "ferias-familia-2026-2027": {
+  "host": "ferias-familia-2026-2027.vercel.app",
+  "code": "200",
+  "title": "Férias em Família",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
  "cond-membros-mppe": {
   "host": "cond-membros-mppe.vercel.app",
   "code": "200",
@@ -11,28 +53,10 @@
   "title": "Dashboard Analítico de Mercado — pregão de 27/11/2026 (18:00)",
   "gate": false
  },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
  "carteira-acoes-2026": {
   "host": "carteira-acoes-2026.vercel.app",
   "code": "200",
   "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "estagio-probatorio-turma3-2026": {
@@ -328,12 +352,6 @@
   "code": "200",
   "title": "Boas-vindas aos 11 novos Promotores de Justiça · CGMP/MPPE",
   "gate": true
- },
- "sobre-a-china": {
-  "host": "sobre-a-china.vercel.app",
-  "code": "200",
-  "title": "Sobre a China — Henry Kissinger | Guia de leitura",
-  "gate": false
  },
  "quadro-membros-mppe": {
   "host": "quadro-membros-mppe.vercel.app",
@@ -820,18 +838,6 @@
   "code": "200",
   "title": "Grafo do Vault · chlima123",
   "gate": true
- },
- "guia-sobre-a-alma": {
-  "host": "guia-sobre-a-alma.vercel.app",
-  "code": "200",
-  "title": "Sobre a Alma — Guia Interativo",
-  "gate": false
- },
- "lyra-promotoria-publica": {
-  "host": "lyra-promotoria-publica.vercel.app",
-  "code": "200",
-  "title": "Teoria e Prática da Promotoria Pública — Guia Interativo",
-  "gate": false
  },
  "guia-organon": {
   "host": "guia-organon.vercel.app",
