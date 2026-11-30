@@ -1,4 +1,16 @@
 {
+ "consenso-adhd-2026": {
+  "host": "consenso-adhd-2026.vercel.app",
+  "code": "200",
+  "title": "Consenso Internacional de TDAH",
+  "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 30/11/2026 (11:00)",
+  "gate": false
+ },
  "cubo-magico-guia": {
   "host": "cubo-magico-guia.vercel.app",
   "code": "200",
@@ -70,12 +82,6 @@
   "code": "200",
   "title": "Cond · Membros do MPPE",
   "gate": true
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 27/11/2026 (18:00)",
-  "gate": false
  },
  "carteira-acoes-2026": {
   "host": "carteira-acoes-2026.vercel.app",

@@ -190,6 +190,7 @@ ITENS = [
     ("exames-joemia-2026", "saude", "Resultados de exames de Ana Joêmia · 25/08"),
     ("judicializacao-planos-saude", "saude", "Relatório 2026 da judicialização de planos de saúde"),
     ("wapo-tdah-esportes", "saude", "TDAH e esporte: habilidade aberta × fechada, dose em MET-min e o que ainda é hipótese"),
+    ("consenso-adhd-2026", "saude", "Consenso internacional de TDAH 2026: 252 conclusões em 118 autores, o que mudou desde 2021"),
     ("guia-judicializacao-saude", "saude", "Guia interativo da judicialização da saúde"),
     ("ancora-judicializacao-saude", "saude", "Âncora do acervo audiovisual sobre judicialização"),
     ("genetica-medica-carreiras-2026", "saude", "Geneticista médico × não-médico: pisos e tetos de remuneração"),
