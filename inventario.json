@@ -1,20 +1,8 @@
 {
- "consenso-adhd-2026": {
-  "host": "consenso-adhd-2026.vercel.app",
+ "congelamento-ferias-2027": {
+  "host": "congelamento-ferias-2027.vercel.app",
   "code": "200",
-  "title": "Consenso Internacional de TDAH",
-  "gate": false
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 30/11/2026 (11:00)",
-  "gate": false
- },
- "cubo-magico-guia": {
-  "host": "cubo-magico-guia.vercel.app",
-  "code": "200",
-  "title": "Cubo Mágico 3×3 · montagem guiada",
+  "title": "Congelamento · Férias 2027",
   "gate": false
  },
  "dashboard-long-short": {
@@ -23,16 +11,40 @@
   "title": "Dashboard Long/Short — Operações",
   "gate": true
  },
- "guia-organon": {
-  "host": "guia-organon.vercel.app",
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "Órganon — guia de leitura",
+  "title": "Dashboard Analítico de Mercado — pregão de 30/11/2026 (17:00)",
+  "gate": false
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
  "distribuicao-caruaru": {
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "consenso-adhd-2026": {
+  "host": "consenso-adhd-2026.vercel.app",
+  "code": "200",
+  "title": "Consenso Internacional de TDAH",
+  "gate": false
+ },
+ "cubo-magico-guia": {
+  "host": "cubo-magico-guia.vercel.app",
+  "code": "200",
+  "title": "Cubo Mágico 3×3 · montagem guiada",
+  "gate": false
+ },
+ "guia-organon": {
+  "host": "guia-organon.vercel.app",
+  "code": "200",
+  "title": "Órganon — guia de leitura",
   "gate": false
  },
  "guia-etica-nicomaco": {
@@ -82,12 +94,6 @@
   "code": "200",
   "title": "Cond · Membros do MPPE",
   "gate": true
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
  },
  "estagio-probatorio-turma3-2026": {
   "host": "estagio-probatorio-turma3-2026.vercel.app",

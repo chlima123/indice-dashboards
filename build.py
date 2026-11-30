@@ -211,6 +211,7 @@ ITENS = [
     # ---------------- Pessoal
     ("clima-pe", "pessoal", "Acompanhamento meteorológico de Pernambuco"),
     ("ferias-familia-2026-2027", "pessoal", "Férias em Família 2026/2027 — PWA do Natal em Maragogi e do Réveillon em Chã Grande: 7 abas, 26 tarefas, 14 grupos de compra, 9 rotinas"),
+    ("congelamento-ferias-2027", "pessoal", "Congelamento Férias 2027 — app de meal prep para 3 adultos (2 com Mounjaro): 20 porções principais, 54 embalagens, lista de compras e calculadora de porções"),
     ("vault-chlima123", "pessoal", "Painel do vault chlima123"),
     ("vault-grapho-chlima123", "pessoal", "Grafo de notas do vault chlima123"),
     ("okinawa-vanekairi", "pessoal", "Caderno de viagem Okinawa — OMO5 Naha"),
