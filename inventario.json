@@ -1,4 +1,40 @@
 {
+ "horas-extras-aparecida": {
+  "host": "horas-extras-aparecida.vercel.app",
+  "code": "200",
+  "title": "Horas extras e remuneração · Maria Aparecida · jan/2025 – nov/2026",
+  "gate": true
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 01/12/2026 (18:00)",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
+  "gate": false
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "procuradoria-civel-estatisticas": {
+  "host": "procuradoria-civel-estatisticas.vercel.app",
+  "code": "200",
+  "title": "Procuradoria de Justiça Cível — MPPE | Estatísticas",
+  "gate": false
+ },
  "salas-vip-cartoes": {
   "host": "salas-vip-cartoes.vercel.app",
   "code": "200",
@@ -11,34 +47,10 @@
   "title": "Estágio probatório — Turma 3 (MPPE)",
   "gate": true
  },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 30/11/2026 (18:00)",
-  "gate": false
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
  "congelamento-ferias-2027": {
   "host": "congelamento-ferias-2027.vercel.app",
   "code": "200",
   "title": "Congelamento · Férias 2027",
-  "gate": false
- },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
  "consenso-adhd-2026": {
@@ -141,12 +153,6 @@
   "host": "raizes-do-brasil-omega.vercel.app",
   "code": "200",
   "title": "Raízes do Brasil — guia de leitura",
-  "gate": false
- },
- "procuradoria-civel-estatisticas": {
-  "host": "procuradoria-civel-estatisticas.vercel.app",
-  "code": "200",
-  "title": "Procuradoria de Justiça Cível — MPPE | Estatísticas",
   "gate": false
  },
  "o-que-faz-o-brasil-brasil": {

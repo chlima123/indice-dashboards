@@ -216,6 +216,7 @@ ITENS = [
     ("vault-grapho-chlima123", "pessoal", "Grafo de notas do vault chlima123"),
     ("okinawa-vanekairi", "pessoal", "Caderno de viagem Okinawa — OMO5 Naha"),
     ("consolidado-supermercado", "pessoal", "Consolidado de preços de supermercado 2026"),
+    ("horas-extras-aparecida", "pessoal", "Horas extras e remuneração da empregada doméstica: 1.590 h e R$ 46,4 mil líquidos em 21 meses, com média móvel de 12 meses (com senha)"),
 ]
 
 # ---------------------------------------------------------------- externos
