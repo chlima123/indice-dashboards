@@ -2,7 +2,7 @@
  "mercado-analitico": {
   "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 02/12/2026 (18:00)",
+  "title": "Dashboard Analítico de Mercado — pregão de 03/12/2026 (18:00)",
   "gate": false
  },
  "carteira-acoes-2026": {
@@ -17,17 +17,23 @@
   "title": "Dashboard Long/Short — Operações",
   "gate": true
  },
- "movimentacoes-carreira-mppe": {
-  "host": "movimentacoes-carreira-mppe.vercel.app",
-  "code": "200",
-  "title": "MPPE · Movimentações de Carreira",
-  "gate": true
- },
  "distribuicao-caruaru": {
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "movimentacoes-carreira-mppe": {
+  "host": "movimentacoes-carreira-mppe.vercel.app",
+  "code": "200",
+  "title": "MPPE · Movimentações de Carreira",
+  "gate": true
  },
  "horas-extras-aparecida": {
   "host": "horas-extras-aparecida.vercel.app",
@@ -99,12 +105,6 @@
   "host": "sobre-a-china.vercel.app",
   "code": "200",
   "title": "Sobre a China — guia de leitura",
-  "gate": false
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "guia-sobre-a-alma": {
