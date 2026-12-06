@@ -1,14 +1,8 @@
 {
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
   "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 04/12/2026 (18:00)",
-  "gate": false
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "dashboard-long-short": {
@@ -23,10 +17,16 @@
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "title": "Dashboard Analítico de Mercado — pregão de 04/12/2026 (18:00)",
+  "gate": false
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
  "movimentacoes-carreira-mppe": {
