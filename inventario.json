@@ -1018,5 +1018,11 @@
   "code": "200",
   "title": "Cybersecurity & Artificial Intelligence — guia de leitura",
   "gate": false
+ },
+ "biblia-das-opcoes": {
+  "host": "biblia-das-opcoes.vercel.app",
+  "code": "200",
+  "title": "A Bíblia das Opções — guia de leitura",
+  "gate": false
  }
 }
