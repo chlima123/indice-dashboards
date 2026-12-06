@@ -1012,5 +1012,11 @@
   "code": "200",
   "title": "Registro de Correições — CGMP/MPPE",
   "gate": true
+ },
+ "cyber-playbook-ue": {
+  "host": "cyber-playbook-ue.vercel.app",
+  "code": "200",
+  "title": "Cybersecurity & Artificial Intelligence — guia de leitura",
+  "gate": false
  }
 }
