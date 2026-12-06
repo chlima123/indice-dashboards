@@ -1024,5 +1024,11 @@
   "code": "200",
   "title": "A Bíblia das Opções — guia de leitura",
   "gate": false
+ },
+ "opcoes-cap7": {
+  "host": "opcoes-cap7.vercel.app",
+  "code": "200",
+  "title": "Capítulo 7 — Sintéticos · A Bíblia das Opções",
+  "gate": false
  }
 }

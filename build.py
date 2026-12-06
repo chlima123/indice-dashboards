@@ -136,6 +136,7 @@ ITENS = [
     ("era-da-ia", "livro", "A Era da IA (Kissinger, Schmidt e Huttenlocher): argumento, 7 capítulos e linha do tempo"),
     ("cointeligencia", "livro", "Cointeligência, de Ethan Mollick: 9 capítulos + introdução, 11 citações, 40 conceitos"),
     ("biblia-das-opcoes", "livro", "A Bíblia das Opções, de Guy Cohen: 9 capítulos, 104 seções com uma ficha por estratégia (pernas, risco, breakevens, saída), 58 estratégias e 46 conceitos — do four-brick ao filtro fiscal"),
+    ("opcoes-cap7", "economia", "Capítulo 7 de A Bíblia das Opções em 12 painéis idênticos: um por estratégia sintética (collar, sintéticos, straddles sintéticos, combos, box), com payoff de três curvas, gregos por perna e cenários"),
     ("cyber-playbook-ue", "livro", "Cybersecurity & Artificial Intelligence (Sciacovelli, Dimauro e Siciliano, eds., 2026): 23 capítulos + 2 prefácios, 25 citações conferidas contra o PDF, 23 conceitos, 7 eixos e 5 percursos"),
     ("lieberman-corpo-humano", "livro", "A história do corpo humano (Lieberman): 13 capítulos, 5 transições evolutivas, 9 citações literais e 31 conceitos — mapa, síntese e glossário"),
     ("sobre-a-china", "livro", "Sobre a China (Kissinger): guia navegável em 20 textos — 18 capítulos, 61 subseções, 13 citações, 37 conceitos e 7 eixos"),
