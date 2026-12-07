@@ -41,6 +41,7 @@ BUSCAS = {
     "turma 3": "estagio-probatorio-turma3-2026",
     # o termo "offline" passou a casar também economia-offline; "pwa" é exclusivo do app
     "pwa": "membros-mppe-app",
+    "receitas da casa": "receitas-casa",
 }
 
 falhas = []
