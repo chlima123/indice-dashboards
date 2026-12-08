@@ -1,4 +1,10 @@
 {
+ "congelamento-ferias-2027": {
+  "host": "congelamento-ferias-2027.vercel.app",
+  "code": "200",
+  "title": "Congelamento · Férias 2027",
+  "gate": false
+ },
  "hum10-caseiro": {
   "host": "hum10-caseiro.vercel.app",
   "code": "200",
@@ -88,12 +94,6 @@
   "code": "200",
   "title": "Estágio probatório — Turma 3 (MPPE)",
   "gate": true
- },
- "congelamento-ferias-2027": {
-  "host": "congelamento-ferias-2027.vercel.app",
-  "code": "200",
-  "title": "Congelamento · Férias 2027",
-  "gate": false
  },
  "consenso-adhd-2026": {
   "host": "consenso-adhd-2026.vercel.app",
