@@ -116,6 +116,7 @@ ITENS = [
     ("jardim-praca-saldanha", "livro", "O Jardim e a Praça, de Nelson Saldanha (1983): privado × público, espectro e a dupla carência brasileira"),
     ("kant-metafisica-costumes", "livro", "A Metafísica dos Costumes, de Kant"),
     ("condicao-humana", "livro", "A Condição Humana, de Hannah Arendt"),
+    ("hum10-caseiro", "livro", "25 obras em 25 semanas, na ordem exata do curso, com as aulas dos próprios professores em vídeo"),
     ("huntington-choque-civilizacoes", "livro", "O Choque das Civilizações, de Huntington"),
     ("tao-da-fisica", "livro", "O Tao da Física, de Fritjof Capra"),
     ("lyra-promotoria-publica", "livro", "Teoria e Prática da Promotoria Pública"),
