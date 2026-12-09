@@ -1,20 +1,26 @@
 {
- "congelamento-ferias-2027": {
-  "host": "congelamento-ferias-2027.vercel.app",
+ "saude-atividade": {
+  "host": "saude-atividade.vercel.app",
   "code": "200",
-  "title": "Congelamento · Férias 2027",
+  "title": "Atividade física · passos e exercício",
   "gate": false
  },
- "hum10-caseiro": {
-  "host": "hum10-caseiro.vercel.app",
+ "saude-sono": {
+  "host": "saude-sono.vercel.app",
   "code": "200",
-  "title": "HUM 10 caseiro — o curso de Harvard, montado em casa",
+  "title": "Sono · duração, fases e eficiência",
+  "gate": false
+ },
+ "saude-peso": {
+  "host": "saude-peso.vercel.app",
+  "code": "200",
+  "title": "Peso · 27/11 a 08/12/2026",
   "gate": false
  },
  "mercado-analitico": {
   "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 07/12/2026 (18:01)",
+  "title": "Dashboard Analítico de Mercado — pregão de 08/12/2026 (18:00)",
   "gate": false
  },
  "carteira-acoes-2026": {
@@ -33,6 +39,30 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "ferias-familia-2026-2027": {
+  "host": "ferias-familia-2026-2027.vercel.app",
+  "code": "200",
+  "title": "Férias em Família",
+  "gate": false
+ },
+ "congelamento-ferias-2027": {
+  "host": "congelamento-ferias-2027.vercel.app",
+  "code": "200",
+  "title": "Congelamento · Férias 2027",
+  "gate": false
+ },
+ "hum10-caseiro": {
+  "host": "hum10-caseiro.vercel.app",
+  "code": "200",
+  "title": "HUM 10 caseiro — o curso de Harvard, montado em casa",
   "gate": false
  },
  "receitas-casa": {
@@ -57,12 +87,6 @@
   "host": "cyber-playbook-ue.vercel.app",
   "code": "200",
   "title": "Cybersecurity &amp; Artificial Intelligence — guia de leitura",
-  "gate": false
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "movimentacoes-carreira-mppe": {
@@ -141,12 +165,6 @@
   "host": "guia-sobre-a-alma.vercel.app",
   "code": "200",
   "title": "Sobre a Alma — guia de leitura",
-  "gate": false
- },
- "ferias-familia-2026-2027": {
-  "host": "ferias-familia-2026-2027.vercel.app",
-  "code": "200",
-  "title": "Férias em Família",
   "gate": false
  },
  "cond-membros-mppe": {
