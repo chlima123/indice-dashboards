@@ -14,19 +14,25 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 09/12/2026",
+  "title": "Peso · 04/11 a 10/12/2026",
+  "gate": false
+ },
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 10/12/2026 (18:00)",
   "gate": false
  },
  "carteira-acoes-2026": {
   "host": "carteira-acoes-2026.vercel.app",
   "code": "200",
   "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 09/12/2026 (13:00)",
   "gate": false
  },
  "dashboard-long-short": {
@@ -39,6 +45,18 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "exames-charles-2026": {
+  "host": "exames-charles-2026.vercel.app",
+  "code": "200",
+  "title": "Exames laboratoriais — Charles",
+  "gate": true
+ },
+ "mesas-evento": {
+  "host": "mesas-evento.vercel.app",
+  "code": "200",
+  "title": "Mapa de Mesas — escolha ao vivo",
   "gate": false
  },
  "consolidado-supermercado": {
@@ -63,12 +81,6 @@
   "host": "hum10-caseiro.vercel.app",
   "code": "200",
   "title": "HUM 10 caseiro — o curso de Harvard, montado em casa",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
   "gate": false
  },
  "opcoes-cap7": {
