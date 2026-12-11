@@ -111,6 +111,7 @@ ITENS = [
     ("analise-sentenca-sulamerica-2026", "juris", "Análise da sentença da ACP SulAmérica (34ª Vara Cível)"),
     ("proporcional-razoavel", "juris", "Virgílio Afonso da Silva, capítulo a capítulo"),
     ("relevancia-questao-federal", "juris", "Relevância da questão federal no REsp"),
+    ("agilizacao-processual-tjs", "juris", "26 TJs e o DF comparados ao pacote do TJPE: 8 equivalentes estruturais, 25 com algum mecanismo, 1 sem achado"),
     # ---------------- Guias de livros
     ("gramsci-coutinho", "livro", "Gramsci: um estudo sobre seu pensamento político"),
     ("jardim-praca-saldanha", "livro", "O Jardim e a Praça, de Nelson Saldanha (1983): privado × público, espectro e a dupla carência brasileira"),
