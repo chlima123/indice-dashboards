@@ -103,6 +103,7 @@ ITENS = [
     ("lindb-dashboard", "lei", "LINDB (DL 4.657/1942) navegável, artigo a artigo"),
     ("mci-dashboard", "lei", "Marco Civil da Internet 12.965/2014, artigo a artigo"),
     ("vade-mecum-mobile", "lei", "Vade Mecum Digital — índice mobile dos 14 painéis · 5.354 dispositivos"),
+    ("oab-dashboard", "lei", "Estatuto da Advocacia e da OAB (Lei 8.906/1994) artigo a artigo · 96 artigos em 22 capítulos"),
     # ---------------- Jurisprudência
     ("ementario-cnmp", "juris", "Ementário do Conselho Nacional do Ministério Público"),
     ("ementario-cgmp-rs", "juris", "Ementário da Corregedoria-Geral do MP do RS"),
@@ -157,6 +158,12 @@ ITENS = [
     ("homem-cordial", "livro", "O Homem Cordial, de Sérgio Buarque de Holanda (Grandes Ideias, 2012): 5 ensaios, 45 subseções, 17 citações, 35 conceitos"),
     ("o-que-faz-o-brasil-brasil", "livro", "O que faz o brasil, Brasil?, de Roberto DaMatta (Rocco 2011): 8 capítulos, 72 subseções, 24 citações, 28 conceitos"),
     ("raizes-do-brasil", "livro", "Raízes do Brasil, de Sérgio Buarque de Holanda (edição crítica 80 anos): 7 capítulos, 63 subseções, 22 citações, 45 conceitos"),
+    # ---------------- Cursos em vídeo (páginas de aula)
+    ("yale-evolution-medicine", "livro", "Evolution and Medicine (Yale · Stephen C. Stearns, 2015): 8 de 65 aulas fichadas, 8 resumos Cornell e a fila de 57 com o vídeo de cada uma"),
+    ("yale-political-philosophy-smith", "livro", "Introduction to Political Philosophy (Yale · Steven B. Smith, 2008): 14 de 24 aulas fichadas em 4 unidades (Locke, Rousseau, Tocqueville) e a fila de 10"),
+    ("yale-game-theory-polak", "livro", "Game Theory (Yale · Ben Polak, 2007): 7 de 24 aulas fichadas e a fila de 17, com resumo Cornell e PDF por aula"),
+    ("calculo-i-ime-usp", "livro", "Cálculo I (IME-USP · Alexandre Lymberopoulos, 2018): 5 de 34 aulas fichadas, 3 vídeos por aula, fila de 29"),
+    ("matematica-financeira-usp", "livro", "Matemática Financeira e Introdução às Finanças (Aulas USP, 2017): 5 de 10 aulas fichadas e a fila de 5"),
     # ---------------- Vestibular
     ("unicap-medicina-2027", "vestibular", "Medicina UNICAP 2027.1: o que a prova cobra e o que o curso ensina"),
     ("fps-medicina-2027", "vestibular", "Medicina FPS 2027.1: a prova, o conteúdo e o curso"),
@@ -194,9 +201,9 @@ ITENS = [
     ("china-20-dias", "pessoal", "Roteiro de 20 dias pela China em 7 bases, com mapa interativo"),
     ("exames-joemia-2026", "saude", "Resultados de exames de Ana Joêmia · 25/08"),
     ("exames-charles-2026", "saude", "Exames laboratoriais do Charles: 69 exames em 10 grupos, com faixa de referência, valor anterior e série histórica de cada um"),
-    ("saude-peso", "saude", "34 pesagens, IMC e gordura corporal: 82,3 kg no fim do período, médio de 82,2 kg e mínimo de 81,2 kg em 28/11"),
+    ("saude-peso", "saude", "35 pesagens, IMC e gordura corporal: 82,5 kg no fim do período, médio de 82,2 kg e mínimo de 81,2 kg em 28/11"),
     ("saude-sono", "saude", "38 sessões do Apple Health; 5,8 h por noite em 36 noites completas contra 7 h de referência, com composição, despertares e cochilos"),
-    ("saude-atividade", "saude", "39 dias de passos, distância e exercício: 6,0 mil passos/dia contra 8 mil de referência, 177 km e 409 min de exercício"),
+    ("saude-atividade", "saude", "39 dias de passos, distância e exercício: 6,0 mil passos/dia contra 8 mil de referência, 179 km e 409 min de exercício"),
     ("judicializacao-planos-saude", "saude", "Relatório 2026 da judicialização de planos de saúde"),
     ("wapo-tdah-esportes", "saude", "TDAH e esporte: habilidade aberta × fechada, dose em MET-min e o que ainda é hipótese"),
     ("consenso-adhd-2026", "saude", "Consenso internacional de TDAH 2026: 252 conclusões em 118 autores, o que mudou desde 2021"),
@@ -228,6 +235,7 @@ ITENS = [
     ("okinawa-vanekairi", "pessoal", "Caderno de viagem Okinawa — OMO5 Naha"),
     ("consolidado-supermercado", "pessoal", "Consolidado de preços de supermercado 2026"),
     ("horas-extras-aparecida", "pessoal", "Horas extras e remuneração da empregada doméstica: 1.590 h e R$ 46,4 mil líquidos em 21 meses, com média móvel de 12 meses (com senha)"),
+    ("baile-formatura-otavio-2026", "pessoal", "Baile de Formatura 2026 do Otávio (Colégio Cognitivo · CECON Olinda, 17/12): buffet, mapa do salão e o caminho até a mesa 93"),
 ]
 
 # ---------------------------------------------------------------- externos

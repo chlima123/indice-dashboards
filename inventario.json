@@ -1,4 +1,100 @@
 {
+ "matematica-financeira-usp": {
+  "host": "matematica-financeira-usp.vercel.app",
+  "code": "200",
+  "title": "Matemática Financeira e Introdução às Finanças — Aulas USP · Canal USP · 2017",
+  "gate": false
+ },
+ "calculo-i-ime-usp": {
+  "host": "calculo-i-ime-usp.vercel.app",
+  "code": "200",
+  "title": "Cálculo I — IME-USP · Alexandre Lymberopoulos · 2018",
+  "gate": false
+ },
+ "yale-game-theory-polak": {
+  "host": "yale-game-theory-polak.vercel.app",
+  "code": "200",
+  "title": "Game Theory — Yale · Ben Polak · 2007",
+  "gate": false
+ },
+ "yale-political-philosophy-smith": {
+  "host": "yale-political-philosophy-smith.vercel.app",
+  "code": "200",
+  "title": "Introduction to Political Philosophy — Yale · Steven B. Smith · 2008",
+  "gate": false
+ },
+ "yale-evolution-medicine": {
+  "host": "yale-evolution-medicine.vercel.app",
+  "code": "200",
+  "title": "Evolution and Medicine — Yale · Stephen C. Stearns (2015)",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "saude-atividade": {
+  "host": "saude-atividade.vercel.app",
+  "code": "200",
+  "title": "Atividade física · passos e exercício",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "baile-formatura-otavio-2026": {
+  "host": "baile-formatura-otavio-2026.vercel.app",
+  "code": "200",
+  "title": "Otávio Lima · Baile de Formatura 2026 — Colégio Cognitivo",
+  "gate": false
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "saude-sono": {
+  "host": "saude-sono.vercel.app",
+  "code": "200",
+  "title": "Sono · duração, fases e eficiência",
+  "gate": false
+ },
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
+ "vade-mecum-mobile": {
+  "host": "vade-mecum-mobile.vercel.app",
+  "code": "200",
+  "title": "Vade Mecum Digital — Índice Mobile",
+  "gate": false
+ },
+ "vade-mecum-digital": {
+  "host": "vade-mecum-digital.vercel.app",
+  "code": "200",
+  "title": "Vade Mecum Digital — Índice de Painéis Navegáveis",
+  "gate": false
+ },
+ "oab-dashboard": {
+  "host": "oab-dashboard-five.vercel.app",
+  "code": "200",
+  "title": "Estatuto da OAB Navegável — Advocacia e Ordem dos Advogados do Brasil (Lei 8.906/1994)",
+  "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 11/12/2026 (18:00)",
+  "gate": false
+ },
  "agilizacao-processual-tjs": {
   "host": "agilizacao-processual-tjs.vercel.app",
   "code": "200",
@@ -11,46 +107,10 @@
   "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 11/12/2026 (17:00)",
-  "gate": false
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
- },
- "saude-atividade": {
-  "host": "saude-atividade.vercel.app",
-  "code": "200",
-  "title": "Atividade física · passos e exercício",
-  "gate": false
- },
- "saude-sono": {
-  "host": "saude-sono.vercel.app",
-  "code": "200",
-  "title": "Sono · duração, fases e eficiência",
-  "gate": false
- },
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
   "title": "Peso · 04/11 a 10/12/2026",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
   "gate": false
  },
  "exames-charles-2026": {
@@ -63,12 +123,6 @@
   "host": "mesas-evento.vercel.app",
   "code": "200",
   "title": "Mapa de Mesas — escolha ao vivo",
-  "gate": false
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "ferias-familia-2026-2027": {
@@ -472,18 +526,6 @@
   "code": "200",
   "title": "Quadro Geral de Membros — MPPE · Conjunto A",
   "gate": true
- },
- "vade-mecum-mobile": {
-  "host": "vade-mecum-mobile.vercel.app",
-  "code": "200",
-  "title": "Vade Mecum Digital — Índice Mobile",
-  "gate": false
- },
- "vade-mecum-digital": {
-  "host": "vade-mecum-digital.vercel.app",
-  "code": "200",
-  "title": "Vade Mecum Digital — Índice de Painéis Navegáveis",
-  "gate": false
  },
  "mci-dashboard": {
   "host": "mci-dashboard-eight.vercel.app",
