@@ -1,4 +1,28 @@
 {
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
+ "saude-atividade": {
+  "host": "saude-atividade.vercel.app",
+  "code": "200",
+  "title": "Atividade física · passos e exercício",
+  "gate": false
+ },
+ "saude-sono": {
+  "host": "saude-sono.vercel.app",
+  "code": "200",
+  "title": "Sono · duração, fases e eficiência",
+  "gate": false
+ },
+ "saude-peso": {
+  "host": "saude-peso.vercel.app",
+  "code": "200",
+  "title": "Peso · 04/11 a 11/12/2026",
+  "gate": false
+ },
  "matematica-financeira-usp": {
   "host": "matematica-financeira-usp.vercel.app",
   "code": "200",
@@ -35,12 +59,6 @@
   "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
- "saude-atividade": {
-  "host": "saude-atividade.vercel.app",
-  "code": "200",
-  "title": "Atividade física · passos e exercício",
-  "gate": false
- },
  "dashboard-long-short": {
   "host": "dashboard-long-short.vercel.app",
   "code": "200",
@@ -57,18 +75,6 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
- },
- "saude-sono": {
-  "host": "saude-sono.vercel.app",
-  "code": "200",
-  "title": "Sono · duração, fases e eficiência",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
   "gate": false
  },
  "vade-mecum-mobile": {
@@ -105,12 +111,6 @@
   "host": "carteira-acoes-2026.vercel.app",
   "code": "200",
   "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "saude-peso": {
-  "host": "saude-peso.vercel.app",
-  "code": "200",
-  "title": "Peso · 04/11 a 10/12/2026",
   "gate": false
  },
  "exames-charles-2026": {
