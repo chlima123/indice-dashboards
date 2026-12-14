@@ -1,4 +1,10 @@
 {
+ "cf-dashboard": {
+  "host": "cf-dashboard-lac.vercel.app",
+  "code": "200",
+  "title": "Constituição Federal Navegável — CF/1988 e ADCT",
+  "gate": false
+ },
  "receitas-casa": {
   "host": "receitas-casa.vercel.app",
   "code": "200",
@@ -20,7 +26,19 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 11/12/2026",
+  "title": "Peso · 04/11 a 13/12/2026",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
  "matematica-financeira-usp": {
@@ -59,22 +77,10 @@
   "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
  "baile-formatura-otavio-2026": {
   "host": "baile-formatura-otavio-2026.vercel.app",
   "code": "200",
   "title": "Otávio Lima · Baile de Formatura 2026 — Colégio Cognitivo",
-  "gate": false
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
  "vade-mecum-mobile": {
@@ -603,12 +609,6 @@
   "host": "cpc-dashboard-tan.vercel.app",
   "code": "200",
   "title": "CPC Navegável — Código de Processo Civil (Lei 13.105/2015)",
-  "gate": false
- },
- "cf-dashboard": {
-  "host": "cf-dashboard-lac.vercel.app",
-  "code": "200",
-  "title": "Constituição Federal Navegável — CF/1988 e ADCT",
   "gate": false
  },
  "cdc-dashboard": {
