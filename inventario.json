@@ -1,16 +1,4 @@
 {
- "cf-dashboard": {
-  "host": "cf-dashboard-lac.vercel.app",
-  "code": "200",
-  "title": "Constituição Federal Navegável — CF/1988 e ADCT",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
-  "gate": false
- },
  "saude-atividade": {
   "host": "saude-atividade.vercel.app",
   "code": "200",
@@ -26,7 +14,37 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 13/12/2026",
+  "title": "Peso · 04/11 a 15/12/2026",
+  "gate": false
+ },
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
+ "movimentacoes-carreira-mppe": {
+  "host": "movimentacoes-carreira-mppe.vercel.app",
+  "code": "200",
+  "title": "MPPE · Movimentações de Carreira",
+  "gate": true
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 14/12/2026 (18:00)",
+  "gate": false
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
  "dashboard-long-short": {
@@ -39,6 +57,12 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "cf-dashboard": {
+  "host": "cf-dashboard-lac.vercel.app",
+  "code": "200",
+  "title": "Constituição Federal Navegável — CF/1988 e ADCT",
   "gate": false
  },
  "matematica-financeira-usp": {
@@ -71,12 +95,6 @@
   "title": "Evolution and Medicine — Yale · Stephen C. Stearns (2015)",
   "gate": false
  },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
-  "gate": false
- },
  "baile-formatura-otavio-2026": {
   "host": "baile-formatura-otavio-2026.vercel.app",
   "code": "200",
@@ -101,22 +119,10 @@
   "title": "Estatuto da OAB Navegável — Advocacia e Ordem dos Advogados do Brasil (Lei 8.906/1994)",
   "gate": false
  },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 11/12/2026 (18:00)",
-  "gate": false
- },
  "agilizacao-processual-tjs": {
   "host": "agilizacao-processual-tjs.vercel.app",
   "code": "200",
   "title": "Agilização processual nos TJs · 2023–2026",
-  "gate": false
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
  "exames-charles-2026": {
@@ -166,12 +172,6 @@
   "code": "200",
   "title": "Cybersecurity &amp; Artificial Intelligence — guia de leitura",
   "gate": false
- },
- "movimentacoes-carreira-mppe": {
-  "host": "movimentacoes-carreira-mppe.vercel.app",
-  "code": "200",
-  "title": "MPPE · Movimentações de Carreira",
-  "gate": true
  },
  "horas-extras-aparecida": {
   "host": "horas-extras-aparecida.vercel.app",
