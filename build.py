@@ -186,6 +186,7 @@ ITENS = [
     ("lft-medo-cambio", "economia", "Quanto da LFT pode virar dólar? Painel analítico"),
     ("salas-vip-cartoes", "economia", "Salas VIP por cartão: cotas, gasto mínimo e as salas de REC, CGH, BSB e MAD"),
     ("dashboard-faturas-cartoes", "economia", "Faturas de cartão de crédito, mês a mês (até out/2026)"),
+    ("cartoes-premium-2026", "economia", "Santander Unique e Unlimited contra Revolut Metal e Ultra: custo por 1.000 pontos, lounge e isenção no seu perfil (com senha)"),
     ("nvidia-3tri-2026", "economia", "Nvidia no 3º tri/2026: receita de US$ 116 bi, ação em queda"),
     # ---------------- Política
     ("pesquisas-2turno-2026", "politica", "Calendário das pesquisas do 2º turno presidencial"),
