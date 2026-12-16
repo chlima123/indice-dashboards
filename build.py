@@ -203,7 +203,7 @@ ITENS = [
     ("exames-charles-2026", "saude", "Exames laboratoriais do Charles: 69 exames em 10 grupos, com faixa de referência, valor anterior e série histórica de cada um"),
     ("saude-peso", "saude", "38 pesagens, IMC e gordura corporal: 82,6 kg no fim do período, médio de 82,2 kg e mínimo de 81,2 kg em 28/11"),
     ("saude-sono", "saude", "42 sessões do Apple Health; 5,8 h por noite em 40 noites completas contra 7 h de referência, com composição, despertares e cochilos"),
-    ("saude-atividade", "saude", "43 dias de passos, distância e exercício: 6,1 mil passos/dia contra 8 mil de referência, 199 km e 455 min de exercício"),
+    ("saude-atividade", "saude", "44 dias de passos, distância e exercício: 6,1 mil passos/dia contra 8 mil de referência, 202 km e 457 min de exercício"),
     ("judicializacao-planos-saude", "saude", "Relatório 2026 da judicialização de planos de saúde"),
     ("wapo-tdah-esportes", "saude", "TDAH e esporte: habilidade aberta × fechada, dose em MET-min e o que ainda é hipótese"),
     ("consenso-adhd-2026", "saude", "Consenso internacional de TDAH 2026: 252 conclusões em 118 autores, o que mudou desde 2021"),

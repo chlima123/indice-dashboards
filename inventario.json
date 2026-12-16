@@ -23,22 +23,10 @@
   "title": "Receitas · Charles",
   "gate": false
  },
- "movimentacoes-carreira-mppe": {
-  "host": "movimentacoes-carreira-mppe.vercel.app",
-  "code": "200",
-  "title": "MPPE · Movimentações de Carreira",
-  "gate": true
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
-  "gate": false
- },
  "mercado-analitico": {
   "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 14/12/2026 (18:00)",
+  "title": "Dashboard Analítico de Mercado — pregão de 15/12/2026 (18:00)",
   "gate": false
  },
  "carteira-acoes-2026": {
@@ -57,6 +45,18 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "movimentacoes-carreira-mppe": {
+  "host": "movimentacoes-carreira-mppe.vercel.app",
+  "code": "200",
+  "title": "MPPE · Movimentações de Carreira",
+  "gate": true
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "cf-dashboard": {
