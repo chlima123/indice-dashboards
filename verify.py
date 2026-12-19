@@ -42,6 +42,9 @@ BUSCAS = {
     # "pwa" envelheceu (casa também Férias em Família); o host do app é exclusivo
     "membros-mppe-app": "membros-mppe-app",
     "receitas da casa": "receitas-casa",
+    "eladgil": "eladgil-ai-10x-2027",
+    "briefing-rae-7": "briefing-rae-7",
+    "uninassau-medicina-2027": "uninassau-medicina-2027",
 }
 
 falhas = []

@@ -1,4 +1,28 @@
 {
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "djen-lote3-caruaru": {
+  "host": "djen-lote3-caruaru.vercel.app",
+  "code": "200",
+  "title": "Achados do DJEN — 19/12/2026 (22 ações)",
+  "gate": true
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "eladgil-ai-10x-2027": {
+  "host": "eladgil-ai-10x-2027.vercel.app",
+  "code": "200",
+  "title": "AI 10X acceleration in 2027 — painel de leitura",
+  "gate": false
+ },
  "saude-atividade": {
   "host": "saude-atividade.vercel.app",
   "code": "200",
@@ -14,7 +38,7 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 16/12/2026",
+  "title": "Peso · 04/11 a 18/12/2026",
   "gate": false
  },
  "receitas-casa": {
@@ -22,6 +46,36 @@
   "code": "200",
   "title": "Receitas · Charles",
   "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 18/12/2026 (18:00)",
+  "gate": false
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "uninassau-medicina-2027": {
+  "host": "uninassau-medicina-2027.vercel.app",
+  "code": "200",
+  "title": "Medicina UNINASSAU Recife — Vestibular 2027.1: prova, correção e matriz",
+  "gate": false
+ },
+ "briefing-rae-7": {
+  "host": "briefing-rae-7.vercel.app",
+  "code": "200",
+  "title": "7ª RAE — Briefing de deliberação · 17/12/2026",
+  "gate": true
  },
  "cf-dashboard": {
   "host": "cf-dashboard-lac.vercel.app",
@@ -41,41 +95,11 @@
   "title": "Cartões premium · custo, lounge e milhas (dez/2026)",
   "gate": true
  },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 16/12/2026 (18:00)",
-  "gate": false
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
- },
  "movimentacoes-carreira-mppe": {
   "host": "movimentacoes-carreira-mppe.vercel.app",
   "code": "200",
   "title": "MPPE · Movimentações de Carreira",
   "gate": true
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
-  "gate": false
  },
  "matematica-financeira-usp": {
   "host": "matematica-financeira-usp.vercel.app",
@@ -831,12 +855,6 @@
   "host": "cnmp-processos-mppe.vercel.app",
   "code": "200",
   "title": "Processos do MP/PE no CNMP — em tramitação",
-  "gate": true
- },
- "djen-lote3-caruaru": {
-  "host": "djen-lote3-caruaru.vercel.app",
-  "code": "200",
-  "title": "Achados do DJEN — 30/10/2026 (32 ações)",
   "gate": true
  },
  "carta-flavio-bolsonaro-2026": {

@@ -83,6 +83,7 @@ ITENS = [
     ("tjpe-circunscricoes-judiciarias", "mppe", "Atlas das comarcas e termos do TJPE"),
     ("nf-066-2025-cgmp", "mppe", "NF 066/2025 — arquivamento e recurso ao OECPJ (análise)"),
     ("cnmp-correicoes-integradas", "mppe", "Modelo de Correções Integradas — CNMP/Corregedoria Nacional (deck)"),
+    ("briefing-rae-7", "mppe", "7ª RAE em 7 abas: os 3 TAPs contra a apresentação, 10 divergências, 20 riscos e 15 indicadores, com fala e texto de ata"),
     # ---------------- Legislação
     ("vade-mecum-digital", "lei", "Índice-mãe dos 8 painéis de lei · 4.153 dispositivos"),
     ("cf-dashboard", "lei", "CF/1988 + ADCT artigo a artigo · 425 dispositivos"),
@@ -173,6 +174,7 @@ ITENS = [
     ("enem-redacao-guia", "vestibular", "Redação ENEM: repertório, leis e temas prováveis"),
     ("enem-metas-2026", "vestibular", "ENEM 2026: metas de acertos por curso — simulador, TRI e mapa de raridade"),
     ("boletim-otavio-2026", "vestibular", "Boletim do 3º ano do EM: 13 disciplinas por unidade, 39 lançamentos e 18 sub-habilidades"),
+    ("uninassau-medicina-2027", "vestibular", "Edital 2027.1 em 4 abas: cronograma até a matrícula, formato da prova de 16/01, matriz do curso e programa por disciplina"),
     # ---------------- Economia
     ("mercado-analitico", "economia", "Fechamento do pregão de 03/11 · 45 ativos, 8 classes"),
     ("form-10k-tech-2026", "economia", "14 relatórios anuais: big techs, semicondutores e infraestrutura"),
@@ -202,9 +204,9 @@ ITENS = [
     ("china-20-dias", "pessoal", "Roteiro de 20 dias pela China em 7 bases, com mapa interativo"),
     ("exames-joemia-2026", "saude", "Resultados de exames de Ana Joêmia · 25/08"),
     ("exames-charles-2026", "saude", "Exames laboratoriais do Charles: 69 exames em 10 grupos, com faixa de referência, valor anterior e série histórica de cada um"),
-    ("saude-peso", "saude", "39 pesagens, IMC e gordura corporal: 81,7 kg no fim do período, médio de 82,2 kg e mínimo de 81,2 kg em 28/11"),
-    ("saude-sono", "saude", "43 sessões do Apple Health; 5,7 h por noite em 41 noites completas contra 7 h de referência, com composição, despertares e cochilos"),
-    ("saude-atividade", "saude", "45 dias de passos, distância e exercício: 6,1 mil passos/dia contra 8 mil de referência, 207 km e 459 min de exercício"),
+    ("saude-peso", "saude", "41 pesagens, IMC e gordura corporal: 82,3 kg no fim do período, médio de 82,2 kg e mínimo de 81,2 kg em 28/11"),
+    ("saude-sono", "saude", "45 sessões do Apple Health; 5,7 h por noite em 43 noites completas contra 7 h de referência, com composição, despertares e cochilos"),
+    ("saude-atividade", "saude", "46 dias de passos, distância e exercício: 6,2 mil passos/dia contra 8 mil de referência, 219 km e 497 min de exercício"),
     ("judicializacao-planos-saude", "saude", "Relatório 2026 da judicialização de planos de saúde"),
     ("wapo-tdah-esportes", "saude", "TDAH e esporte: habilidade aberta × fechada, dose em MET-min e o que ainda é hipótese"),
     ("consenso-adhd-2026", "saude", "Consenso internacional de TDAH 2026: 252 conclusões em 118 autores, o que mudou desde 2021"),
@@ -225,6 +227,7 @@ ITENS = [
     ("ollama-consumo", "tech", "Consumo de tokens no Ollama Cloud, por provedor e modelo"),
     ("hermes-setup-infra", "tech", "A infraestrutura do setup: hardware, agente e modelo, uso, 413 skills, 179 agendamentos e as contas autorizadas — medido na máquina"),
     ("guia-teste", "tech", "Obra de teste — modelo de guia interativo"),
+    ("eladgil-ai-10x-2027", "tech", "Ensaio de previsões de Elad Gil em 9 abas: 37 teses sobre a aceleração de 10× da IA em 2027, 9 gráficos e a fonte de cada número conferida"),
     # ---------------- Pessoal
     ("clima-pe", "pessoal", "Acompanhamento meteorológico de Pernambuco"),
     ("mesas-evento", "pessoal", "Mapa interativo das 225 mesas do evento: planta ampliada, seleção ao vivo por mesa e conferência dos lugares"),
