@@ -1,4 +1,40 @@
 {
+ "saude-atividade": {
+  "host": "saude-atividade.vercel.app",
+  "code": "200",
+  "title": "Atividade física · passos e exercício",
+  "gate": false
+ },
+ "saude-sono": {
+  "host": "saude-sono.vercel.app",
+  "code": "200",
+  "title": "Sono · duração, fases e eficiência",
+  "gate": false
+ },
+ "saude-peso": {
+  "host": "saude-peso.vercel.app",
+  "code": "200",
+  "title": "Peso · 04/11 a 19/12/2026",
+  "gate": false
+ },
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
+ "cgmp-eleicao-monitor": {
+  "host": "cgmp-eleicao-monitor.vercel.app",
+  "code": "200",
+  "title": "CGMP · Posição dos 56 integrantes — monitor",
+  "gate": true
+ },
+ "eladgil-ai-10x-2027": {
+  "host": "eladgil-ai-10x-2027.vercel.app",
+  "code": "200",
+  "title": "AI 10X acceleration in 2027 — painel de leitura",
+  "gate": false
+ },
  "dashboard-long-short": {
   "host": "dashboard-long-short.vercel.app",
   "code": "200",
@@ -15,36 +51,6 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
- },
- "eladgil-ai-10x-2027": {
-  "host": "eladgil-ai-10x-2027.vercel.app",
-  "code": "200",
-  "title": "AI 10X acceleration in 2027 — painel de leitura",
-  "gate": false
- },
- "saude-atividade": {
-  "host": "saude-atividade.vercel.app",
-  "code": "200",
-  "title": "Atividade física · passos e exercício",
-  "gate": false
- },
- "saude-sono": {
-  "host": "saude-sono.vercel.app",
-  "code": "200",
-  "title": "Sono · duração, fases e eficiência",
-  "gate": false
- },
- "saude-peso": {
-  "host": "saude-peso.vercel.app",
-  "code": "200",
-  "title": "Peso · 04/11 a 18/12/2026",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
   "gate": false
  },
  "mercado-analitico": {
@@ -442,12 +448,6 @@
   "code": "200",
   "title": "Aristóteles — o corpus em seis obras — guia de leitura",
   "gate": false
- },
- "cgmp-eleicao-monitor": {
-  "host": "cgmp-eleicao-monitor.vercel.app",
-  "code": "200",
-  "title": "CGMP · Posição dos 58 integrantes — monitor",
-  "gate": true
  },
  "leitura-ativa-metodo": {
   "host": "leitura-ativa-metodo.vercel.app",
