@@ -63,7 +63,7 @@ ITENS = [
     ("mppe-idade-procuradores", "mppe", "Idade dos Procuradores de Justiça"),
     ("mppe-designacoes-cgmp-ativas", "mppe", "Designações por membro · CGMP 2023–2026"),
     ("cgmp-novos-pj-2026", "mppe", "Posse de 19/11/2026: as 11 Promotorias, mapa das 15 circunscrições, deveres e prazos CNMP"),
-    ("cgmp-eleicao-monitor", "mppe", "Posição dos 56 integrantes do CGMP: barra única de Eleitor a Contrário, com a metade da amostra marcada por uma linha preta"),
+    ("cgmp-eleicao-monitor", "mppe", "Posição dos 58 integrantes do CGMP: barra única de Eleitor a Contrário, com a metade da amostra marcada por uma linha preta"),
     ("vitaliciamento-csmp-2109", "mppe", "Vitaliciamento · sessão do CSMP de 21/09"),
     ("estagio-probatorio-turma3-2026", "mppe", "Estágio probatório · Turma 3: 16 fichas (Quadro Geral, antiguidade, CGMP)"),
     ("estagio-probatorio-orientacoes", "mppe", "Estágio probatório: o que a Corregedoria orienta (90 orientações em 5 matérias)"),

@@ -446,7 +446,7 @@
  "cgmp-eleicao-monitor": {
   "host": "cgmp-eleicao-monitor.vercel.app",
   "code": "200",
-  "title": "CGMP · Posição dos 56 integrantes — monitor",
+  "title": "CGMP · Posição dos 58 integrantes — monitor",
   "gate": true
  },
  "leitura-ativa-metodo": {
