@@ -1,4 +1,10 @@
 {
+ "salas-vip-cartoes": {
+  "host": "salas-vip-cartoes.vercel.app",
+  "code": "200",
+  "title": "Salas VIP com os meus cartões — REC · CGH · BSB · MAD",
+  "gate": false
+ },
  "saude-atividade": {
   "host": "saude-atividade.vercel.app",
   "code": "200",
@@ -14,13 +20,31 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 19/12/2026",
+  "title": "Peso · 04/11 a 20/12/2026",
   "gate": false
  },
  "receitas-casa": {
   "host": "receitas-casa.vercel.app",
   "code": "200",
   "title": "Receitas · Charles",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "gate": false
+ },
+ "dashboard-long-short": {
+  "host": "dashboard-long-short.vercel.app",
+  "code": "200",
+  "title": "Dashboard Long/Short — Operações",
+  "gate": true
+ },
+ "distribuicao-caruaru": {
+  "host": "distribuicao-caruaru.vercel.app",
+  "code": "200",
+  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
  "cgmp-eleicao-monitor": {
@@ -35,23 +59,11 @@
   "title": "AI 10X acceleration in 2027 — painel de leitura",
   "gate": false
  },
- "dashboard-long-short": {
-  "host": "dashboard-long-short.vercel.app",
-  "code": "200",
-  "title": "Dashboard Long/Short — Operações",
-  "gate": true
- },
  "djen-lote3-caruaru": {
   "host": "djen-lote3-caruaru.vercel.app",
   "code": "200",
   "title": "Achados do DJEN — 19/12/2026 (22 ações)",
   "gate": true
- },
- "distribuicao-caruaru": {
-  "host": "distribuicao-caruaru.vercel.app",
-  "code": "200",
-  "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
-  "gate": false
  },
  "mercado-analitico": {
   "host": "mercado-analitico.vercel.app",
@@ -63,12 +75,6 @@
   "host": "carteira-acoes-2026.vercel.app",
   "code": "200",
   "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
-  "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "uninassau-medicina-2027": {
@@ -87,12 +93,6 @@
   "host": "cf-dashboard-lac.vercel.app",
   "code": "200",
   "title": "Constituição Federal Navegável — CF/1988 e ADCT",
-  "gate": false
- },
- "salas-vip-cartoes": {
-  "host": "salas-vip-cartoes.vercel.app",
-  "code": "200",
-  "title": "Salas VIP com os meus cartões — REC · CGH · BSB · MAD",
   "gate": false
  },
  "cartoes-premium-2026": {
