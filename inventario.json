@@ -1,10 +1,4 @@
 {
- "salas-vip-cartoes": {
-  "host": "salas-vip-cartoes.vercel.app",
-  "code": "200",
-  "title": "Salas VIP com os meus cartões — REC · CGH · BSB · MAD",
-  "gate": false
- },
  "saude-atividade": {
   "host": "saude-atividade.vercel.app",
   "code": "200",
@@ -20,7 +14,7 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 20/12/2026",
+  "title": "Peso · 04/11 a 21/12/2026",
   "gate": false
  },
  "receitas-casa": {
@@ -29,10 +23,28 @@
   "title": "Receitas · Charles",
   "gate": false
  },
- "consolidado-supermercado": {
-  "host": "consolidado-supermercado.vercel.app",
+ "antiguidade-2inst-analise": {
+  "host": "antiguidade-2inst-analise.vercel.app",
   "code": "200",
-  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
+  "title": "Análise da Lista de Antiguidade — 2ª Instância MPPE",
+  "gate": true
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 21/12/2026 (18:00)",
+  "gate": false
+ },
+ "ferias-familia-2026-2027": {
+  "host": "ferias-familia-2026-2027.vercel.app",
+  "code": "200",
+  "title": "Férias em Família",
+  "gate": false
+ },
+ "carteira-acoes-2026": {
+  "host": "carteira-acoes-2026.vercel.app",
+  "code": "200",
+  "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
  "dashboard-long-short": {
@@ -45,6 +57,18 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "salas-vip-cartoes": {
+  "host": "salas-vip-cartoes.vercel.app",
+  "code": "200",
+  "title": "Salas VIP com os meus cartões — REC · CGH · BSB · MAD",
+  "gate": false
+ },
+ "consolidado-supermercado": {
+  "host": "consolidado-supermercado.vercel.app",
+  "code": "200",
+  "title": "🛒 Consolidado de Itens de Supermercado — 2026",
   "gate": false
  },
  "cgmp-eleicao-monitor": {
@@ -64,18 +88,6 @@
   "code": "200",
   "title": "Achados do DJEN — 19/12/2026 (22 ações)",
   "gate": true
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 18/12/2026 (18:00)",
-  "gate": false
- },
- "carteira-acoes-2026": {
-  "host": "carteira-acoes-2026.vercel.app",
-  "code": "200",
-  "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
  },
  "uninassau-medicina-2027": {
   "host": "uninassau-medicina-2027.vercel.app",
@@ -177,12 +189,6 @@
   "host": "mesas-evento.vercel.app",
   "code": "200",
   "title": "Mapa de Mesas — escolha ao vivo",
-  "gate": false
- },
- "ferias-familia-2026-2027": {
-  "host": "ferias-familia-2026-2027.vercel.app",
-  "code": "200",
-  "title": "Férias em Família",
   "gate": false
  },
  "congelamento-ferias-2027": {
@@ -1125,12 +1131,6 @@
   "host": "watchlist-ti-dashboard.vercel.app",
   "code": "200",
   "title": "Watchlist — Tecnologia da Informação",
-  "gate": true
- },
- "antiguidade-2inst-analise": {
-  "host": "antiguidade-2inst-analise.vercel.app",
-  "code": "200",
-  "title": "",
   "gate": true
  },
  "procuradoria-civel": {
