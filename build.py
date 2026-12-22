@@ -226,6 +226,7 @@ ITENS = [
     ("hermes-bots-guide", "tech", "Guia dos bots do Hermes"),
     ("ollama-consumo", "tech", "Consumo de tokens no Ollama Cloud, por provedor e modelo"),
     ("hermes-setup-infra", "tech", "A infraestrutura do setup: hardware, agente e modelo, uso, 413 skills, 179 agendamentos e as contas autorizadas — medido na máquina"),
+    ("painel-agentes", "tech", "Painel dos Agentes: 11 papéis, 480 skills e 312 crons (222 ativos, 70,8% no_agent) — inventário da automação por papel, tipo e categoria"),
     ("guia-teste", "tech", "Obra de teste — modelo de guia interativo"),
     ("eladgil-ai-10x-2027", "tech", "Ensaio de previsões de Elad Gil em 9 abas: 37 teses sobre a aceleração de 10× da IA em 2027, 9 gráficos e a fonte de cada número conferida"),
     # ---------------- Pessoal
