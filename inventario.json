@@ -14,7 +14,7 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 22/12/2026",
+  "title": "Peso · 04/11 a 23/12/2026",
   "gate": false
  },
  "receitas-casa": {
@@ -23,16 +23,10 @@
   "title": "Receitas · Charles",
   "gate": false
  },
- "ollama-consumo": {
-  "host": "ollama-consumo.vercel.app",
-  "code": "200",
-  "title": "Consumo de tokens · Ollama Cloud",
-  "gate": false
- },
  "mercado-analitico": {
   "host": "mercado-analitico.vercel.app",
   "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 22/12/2026 (18:00)",
+  "title": "Dashboard Analítico de Mercado — pregão de 23/12/2026 (18:00)",
   "gate": false
  },
  "carteira-acoes-2026": {
@@ -41,10 +35,10 @@
   "title": "Carteira de ações — snapshot de 30/10/2026",
   "gate": false
  },
- "painel-agentes": {
-  "host": "painel-agentes-sigma.vercel.app",
+ "ferias-familia-2026-2027": {
+  "host": "ferias-familia-2026-2027.vercel.app",
   "code": "200",
-  "title": "Painel dos Agentes — inventário interno da automação",
+  "title": "Férias em Família",
   "gate": false
  },
  "dashboard-long-short": {
@@ -59,17 +53,23 @@
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
+ "ollama-consumo": {
+  "host": "ollama-consumo.vercel.app",
+  "code": "200",
+  "title": "Consumo de tokens · Ollama Cloud",
+  "gate": false
+ },
+ "painel-agentes": {
+  "host": "painel-agentes-sigma.vercel.app",
+  "code": "200",
+  "title": "Painel dos Agentes — inventário interno da automação",
+  "gate": false
+ },
  "antiguidade-2inst-analise": {
   "host": "antiguidade-2inst-analise.vercel.app",
   "code": "200",
   "title": "Análise da Lista de Antiguidade — 2ª Instância MPPE",
   "gate": true
- },
- "ferias-familia-2026-2027": {
-  "host": "ferias-familia-2026-2027.vercel.app",
-  "code": "200",
-  "title": "Férias em Família",
-  "gate": false
  },
  "salas-vip-cartoes": {
   "host": "salas-vip-cartoes.vercel.app",
