@@ -23,22 +23,10 @@
   "title": "Receitas · Charles",
   "gate": false
  },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 23/12/2026 (18:00)",
-  "gate": false
- },
  "carteira-acoes-2026": {
   "host": "carteira-acoes-2026.vercel.app",
   "code": "200",
   "title": "Carteira de ações — snapshot de 30/10/2026",
-  "gate": false
- },
- "ferias-familia-2026-2027": {
-  "host": "ferias-familia-2026-2027.vercel.app",
-  "code": "200",
-  "title": "Férias em Família",
   "gate": false
  },
  "dashboard-long-short": {
@@ -47,10 +35,22 @@
   "title": "Dashboard Long/Short — Operações",
   "gate": true
  },
+ "ferias-familia-2026-2027": {
+  "host": "ferias-familia-2026-2027.vercel.app",
+  "code": "200",
+  "title": "Férias em Família",
+  "gate": false
+ },
  "distribuicao-caruaru": {
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 23/12/2026 (18:00)",
   "gate": false
  },
  "ollama-consumo": {
