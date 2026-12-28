@@ -14,13 +14,19 @@
  "saude-peso": {
   "host": "saude-peso.vercel.app",
   "code": "200",
-  "title": "Peso · 04/11 a 23/12/2026",
+  "title": "Peso · 04/11 a 27/12/2026",
   "gate": false
  },
  "receitas-casa": {
   "host": "receitas-casa.vercel.app",
   "code": "200",
   "title": "Receitas · Charles",
+  "gate": false
+ },
+ "ollama-consumo": {
+  "host": "ollama-consumo.vercel.app",
+  "code": "200",
+  "title": "Consumo de tokens · Ollama Cloud",
   "gate": false
  },
  "dashboard-long-short": {
@@ -51,12 +57,6 @@
   "host": "mercado-analitico.vercel.app",
   "code": "200",
   "title": "Dashboard Analítico de Mercado — pregão de 23/12/2026 (18:00)",
-  "gate": false
- },
- "ollama-consumo": {
-  "host": "ollama-consumo.vercel.app",
-  "code": "200",
-  "title": "Consumo de tokens · Ollama Cloud",
   "gate": false
  },
  "painel-agentes": {
