@@ -45,6 +45,8 @@ BUSCAS = {
     "eladgil": "eladgil-ai-10x-2027",
     "briefing-rae-7": "briefing-rae-7",
     "uninassau-medicina-2027": "uninassau-medicina-2027",
+    # carteira da PJ Regional de Caruaru (gate cifrado, slug exclusivo na busca)
+    "pj-caruaru-carteira": "pj-caruaru-carteira",
 }
 
 falhas = []

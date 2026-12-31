@@ -84,6 +84,7 @@ ITENS = [
     ("nf-066-2025-cgmp", "mppe", "NF 066/2025 — arquivamento e recurso ao OECPJ (análise)"),
     ("cnmp-correicoes-integradas", "mppe", "Modelo de Correções Integradas — CNMP/Corregedoria Nacional (deck)"),
     ("briefing-rae-7", "mppe", "7ª RAE em 7 abas: os 3 TAPs contra a apresentação, 10 divergências, 20 riscos e 15 indicadores, com fala e texto de ata"),
+    ("pj-caruaru-carteira", "mppe", "Carteira de processos da PJ Regional de Caruaru: 291 lançamentos, 42 na fila, 94,4% no prazo, com o limite recalculado no calendário forense do TJPE"),
     # ---------------- Legislação
     ("vade-mecum-digital", "lei", "Índice-mãe dos 8 painéis de lei · 4.153 dispositivos"),
     ("cf-dashboard", "lei", "CF/1988 + ADCT artigo a artigo · 425 dispositivos"),
