@@ -1,4 +1,34 @@
 {
+ "saude-atividade": {
+  "host": "saude-atividade.vercel.app",
+  "code": "200",
+  "title": "Atividade física · passos e exercício",
+  "gate": false
+ },
+ "saude-sono": {
+  "host": "saude-sono.vercel.app",
+  "code": "200",
+  "title": "Sono · duração, fases e eficiência",
+  "gate": false
+ },
+ "saude-peso": {
+  "host": "saude-peso.vercel.app",
+  "code": "200",
+  "title": "Peso · 04/11 a 28/12/2026",
+  "gate": false
+ },
+ "bioimpedancia-charles": {
+  "host": "bioimpedancia-charles.vercel.app",
+  "code": "200",
+  "title": "Composição Corporal — Charles · InBody 120",
+  "gate": true
+ },
+ "receitas-casa": {
+  "host": "receitas-casa.vercel.app",
+  "code": "200",
+  "title": "Receitas · Charles",
+  "gate": false
+ },
  "pj-caruaru-carteira": {
   "host": "pj-caruaru-carteira.vercel.app",
   "code": "200",
@@ -29,34 +59,10 @@
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
   "gate": false
  },
- "saude-atividade": {
-  "host": "saude-atividade.vercel.app",
-  "code": "200",
-  "title": "Atividade física · passos e exercício",
-  "gate": false
- },
- "saude-sono": {
-  "host": "saude-sono.vercel.app",
-  "code": "200",
-  "title": "Sono · duração, fases e eficiência",
-  "gate": false
- },
- "saude-peso": {
-  "host": "saude-peso.vercel.app",
-  "code": "200",
-  "title": "Peso · 04/11 a 28/12/2026",
-  "gate": false
- },
  "cpp-dashboard": {
   "host": "cpp-dashboard-nine.vercel.app",
   "code": "200",
   "title": "CPP Navegável — Código de Processo Penal (Decreto-Lei 3.689/1941)",
-  "gate": false
- },
- "receitas-casa": {
-  "host": "receitas-casa.vercel.app",
-  "code": "200",
-  "title": "Receitas · Charles",
   "gate": false
  },
  "ferias-familia-2026-2027": {
@@ -699,12 +705,6 @@
   "host": "anpc-csmp-mppe.vercel.app",
   "code": "200",
   "title": "ANPC no CSMP/MPPE — 19 casos apreciados (2025–2026)",
-  "gate": true
- },
- "bioimpedancia-charles": {
-  "host": "bioimpedancia-charles.vercel.app",
-  "code": "200",
-  "title": "Composição Corporal — Charles · InBody 120",
   "gate": true
  },
  "dashboard-faturas-cartoes": {
