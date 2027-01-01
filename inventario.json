@@ -17,29 +17,17 @@
   "title": "Peso · 04/11 a 28/12/2026",
   "gate": false
  },
- "bioimpedancia-charles": {
-  "host": "bioimpedancia-charles.vercel.app",
-  "code": "200",
-  "title": "Composição Corporal — Charles · InBody 120",
-  "gate": true
- },
  "receitas-casa": {
   "host": "receitas-casa.vercel.app",
   "code": "200",
   "title": "Receitas · Charles",
   "gate": false
  },
- "pj-caruaru-carteira": {
-  "host": "pj-caruaru-carteira.vercel.app",
+ "cnmp-processos-mppe": {
+  "host": "cnmp-processos-mppe.vercel.app",
   "code": "200",
-  "title": "Carteira de processos · PJ Regional de Caruaru",
+  "title": "Processos do MP/PE no CNMP — em tramitação",
   "gate": true
- },
- "mercado-analitico": {
-  "host": "mercado-analitico.vercel.app",
-  "code": "200",
-  "title": "Dashboard Analítico de Mercado — pregão de 30/12/2026 (18:00)",
-  "gate": false
  },
  "carteira-acoes-2026": {
   "host": "carteira-acoes-2026.vercel.app",
@@ -57,6 +45,24 @@
   "host": "distribuicao-caruaru.vercel.app",
   "code": "200",
   "title": "Distribuição de Processos — Procuradoria Cível de Caruaru · Ago/2026",
+  "gate": false
+ },
+ "bioimpedancia-charles": {
+  "host": "bioimpedancia-charles.vercel.app",
+  "code": "200",
+  "title": "Composição Corporal — Charles · InBody 120",
+  "gate": true
+ },
+ "pj-caruaru-carteira": {
+  "host": "pj-caruaru-carteira.vercel.app",
+  "code": "200",
+  "title": "Carteira de processos · PJ Regional de Caruaru",
+  "gate": true
+ },
+ "mercado-analitico": {
+  "host": "mercado-analitico.vercel.app",
+  "code": "200",
+  "title": "Dashboard Analítico de Mercado — pregão de 30/12/2026 (18:00)",
   "gate": false
  },
  "cpp-dashboard": {
@@ -868,12 +874,6 @@
   "code": "200",
   "title": "Eu Acuso — André Lara Resende | a conta de juros e a proposta dos 7,5%",
   "gate": false
- },
- "cnmp-processos-mppe": {
-  "host": "cnmp-processos-mppe.vercel.app",
-  "code": "200",
-  "title": "Processos do MP/PE no CNMP — em tramitação",
-  "gate": true
  },
  "carta-flavio-bolsonaro-2026": {
   "host": "carta-flavio-bolsonaro-2026.vercel.app",
