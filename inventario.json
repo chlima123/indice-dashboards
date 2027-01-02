@@ -1,14 +1,20 @@
 {
- "sushi-bar-livro": {
-  "host": "sushi-bar-livro.vercel.app",
+ "yale-evolution-medicine": {
+  "host": "yale-evolution-medicine.vercel.app",
   "code": "200",
-  "title": "Sushi bar — Tadashi Ono (tradução não oficial)",
+  "title": "Evolution and Medicine — Yale · Stephen C. Stearns · 2015",
   "gate": false
  },
  "receitas-gravlax": {
   "host": "receitas-gravlax.vercel.app",
   "code": "200",
   "title": "10 Gravlax Gastronômicos",
+  "gate": false
+ },
+ "sushi-bar-livro": {
+  "host": "sushi-bar-livro.vercel.app",
+  "code": "200",
+  "title": "Sushi bar — Tadashi Ono (tradução não oficial)",
   "gate": false
  },
  "dashboard-long-short": {
@@ -189,12 +195,6 @@
   "host": "yale-political-philosophy-smith.vercel.app",
   "code": "200",
   "title": "Introduction to Political Philosophy — Yale · Steven B. Smith · 2008",
-  "gate": false
- },
- "yale-evolution-medicine": {
-  "host": "yale-evolution-medicine.vercel.app",
-  "code": "200",
-  "title": "Evolution and Medicine — Yale · Stephen C. Stearns (2015)",
   "gate": false
  },
  "baile-formatura-otavio-2026": {

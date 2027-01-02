@@ -161,7 +161,7 @@ ITENS = [
     ("o-que-faz-o-brasil-brasil", "livro", "O que faz o brasil, Brasil?, de Roberto DaMatta (Rocco 2011): 8 capítulos, 72 subseções, 24 citações, 28 conceitos"),
     ("raizes-do-brasil", "livro", "Raízes do Brasil, de Sérgio Buarque de Holanda (edição crítica 80 anos): 7 capítulos, 63 subseções, 22 citações, 45 conceitos"),
     # ---------------- Cursos em vídeo (páginas de aula)
-    ("yale-evolution-medicine", "livro", "Evolution and Medicine (Yale · Stephen C. Stearns, 2015): 8 de 65 aulas fichadas, 8 resumos Cornell e a fila de 57 com o vídeo de cada uma"),
+    ("yale-evolution-medicine", "livro", "Evolution and Medicine (Yale · Stephen C. Stearns, 2015): as 65 aulas fichadas — resumo Cornell em HTML, PDF e vídeo por aula —, sem fila: curso completo"),
     ("yale-political-philosophy-smith", "livro", "Introduction to Political Philosophy (Yale · Steven B. Smith, 2008): 14 de 24 aulas fichadas em 4 unidades (Locke, Rousseau, Tocqueville) e a fila de 10"),
     ("yale-game-theory-polak", "livro", "Game Theory (Yale · Ben Polak, 2007): 7 de 24 aulas fichadas e a fila de 17, com resumo Cornell e PDF por aula"),
     ("calculo-i-ime-usp", "livro", "Cálculo I (IME-USP · Alexandre Lymberopoulos, 2018): 5 de 34 aulas fichadas, 3 vídeos por aula, fila de 29"),
