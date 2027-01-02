@@ -1,4 +1,28 @@
 {
+ "matematica-financeira-usp": {
+  "host": "matematica-financeira-usp.vercel.app",
+  "code": "200",
+  "title": "Matemática Financeira e Introdução às Finanças — Aulas USP · Canal USP · 2017",
+  "gate": false
+ },
+ "calculo-i-ime-usp": {
+  "host": "calculo-i-ime-usp.vercel.app",
+  "code": "200",
+  "title": "Cálculo I — IME-USP · Alexandre Lymberopoulos · 2018",
+  "gate": false
+ },
+ "yale-game-theory-polak": {
+  "host": "yale-game-theory-polak.vercel.app",
+  "code": "200",
+  "title": "Game Theory — Yale · Ben Polak · 2007",
+  "gate": false
+ },
+ "yale-political-philosophy-smith": {
+  "host": "yale-political-philosophy-smith.vercel.app",
+  "code": "200",
+  "title": "Introduction to Political Philosophy — Yale · Steven B. Smith · 2008",
+  "gate": false
+ },
  "yale-evolution-medicine": {
   "host": "yale-evolution-medicine.vercel.app",
   "code": "200",
@@ -172,30 +196,6 @@
   "code": "200",
   "title": "MPPE · Movimentações de Carreira",
   "gate": true
- },
- "matematica-financeira-usp": {
-  "host": "matematica-financeira-usp.vercel.app",
-  "code": "200",
-  "title": "Matemática Financeira e Introdução às Finanças — Aulas USP · Canal USP · 2017",
-  "gate": false
- },
- "calculo-i-ime-usp": {
-  "host": "calculo-i-ime-usp.vercel.app",
-  "code": "200",
-  "title": "Cálculo I — IME-USP · Alexandre Lymberopoulos · 2018",
-  "gate": false
- },
- "yale-game-theory-polak": {
-  "host": "yale-game-theory-polak.vercel.app",
-  "code": "200",
-  "title": "Game Theory — Yale · Ben Polak · 2007",
-  "gate": false
- },
- "yale-political-philosophy-smith": {
-  "host": "yale-political-philosophy-smith.vercel.app",
-  "code": "200",
-  "title": "Introduction to Political Philosophy — Yale · Steven B. Smith · 2008",
-  "gate": false
  },
  "baile-formatura-otavio-2026": {
   "host": "baile-formatura-otavio-2026.vercel.app",
