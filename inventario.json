@@ -1,4 +1,10 @@
 {
+ "sushi-bar-livro": {
+  "host": "sushi-bar-livro.vercel.app",
+  "code": "200",
+  "title": "Sushi bar — Tadashi Ono (tradução não oficial)",
+  "gate": false
+ },
  "receitas-gravlax": {
   "host": "receitas-gravlax.vercel.app",
   "code": "200",

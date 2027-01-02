@@ -237,6 +237,7 @@ ITENS = [
     ("congelamento-ferias-2027", "pessoal", "Congelamento Férias 2027 — app de meal prep para 3 adultos (2 com Mounjaro): 20 porções principais, 54 embalagens, lista de compras, calculadora de porções e controle de consumo do estoque (log por porção e previsão de duração)"),
     ("receitas-casa", "pessoal", "Receitas da casa — 207 receitas com busca por prato ou ingrediente, filtro por 11 categorias, favoritas, macros, envio por WhatsApp e impressão em documento próprio da receita · instalável no celular e funciona sem internet"),
     ("receitas-gravlax", "pessoal", "10 fichas de cura a seco do @chef.fidelromero — 5 peixes e 5 carnes, com macros por porção, sódio modelado, a proporção de sal de cada ficha e as três regras de segurança que os cards omitem"),
+    ("sushi-bar-livro", "pessoal", "Livro \"Sushi bar\", de Tadashi Ono, em português — 75 receitas em 3 capítulos (forma, enrolado, petiscos) e as 7 seções de abertura traduzidas: ficha por receita com ingredientes, passos, tempo, porção e kcal, busca sem acento, filtro por capítulo e impressão"),
     ("vault-chlima123", "pessoal", "Painel do vault chlima123"),
     ("vault-grapho-chlima123", "pessoal", "Grafo de notas do vault chlima123"),
     ("okinawa-vanekairi", "pessoal", "Caderno de viagem Okinawa — OMO5 Naha"),
